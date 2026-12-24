@@ -1,6 +1,6 @@
 
 
 <p align="center">
-  information systems undergraduate
+  himothy
 </p>
 
