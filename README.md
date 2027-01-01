@@ -1,6 +1,1 @@
-
-
-<p align="center">
-  himothy
-</p>
-
+working on Go, databases, and systems tooling
